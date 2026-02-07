@@ -1,0 +1,19 @@
+package pkg1;
+
+import static org.junit.Assert.*;
+
+import org.junit.Test;
+
+public class CalculationTest {
+
+	@Test
+	public void testAddition() {
+		fail("Not yet implemented");
+	}
+
+	@Test
+	public void testSubtraction() {
+		fail("Not yet implemented");
+	}
+
+}
